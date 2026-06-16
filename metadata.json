@@ -1,0 +1,6 @@
+{
+  "name": "Belajar Hijaiyah Rimba",
+  "description": "Aplikasi pembelajaran interaktif huruf Hijaiyah untuk kanak-kanak berkonsepkan hutan belantara dan haiwan comel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
